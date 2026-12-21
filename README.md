@@ -42,11 +42,11 @@ src="https://img.shields.io/twitch/status/JoshuaACasey?logo=twitchsx&style=for-t
 
 ### ⭐ Recent Stars
 
+- [Helli24/TwitchAdSolutions](https://github.com/Helli24/TwitchAdSolutions) - Twitch ad blocking userscript (vaft) for Tampermonkey, Violentmonkey and uBlock Origin. Fork of ryanbr/TwitchAdSolutions with extra fixes. Found a bug? Please open an issue with the [AD DEBUG] console log.
+- [ryanbr/TwitchAdSolutions](https://github.com/ryanbr/TwitchAdSolutions) - 
 - [emdash-cms/emdash](https://github.com/emdash-cms/emdash) - EmDash is a full-stack TypeScript CMS based on Astro; the spiritual successor to WordPress
 - [ChrisTitusTech/titstack](https://github.com/ChrisTitusTech/titstack) - Antigravity Revamp with review loop skill
 - [storytold/artcraft](https://github.com/storytold/artcraft) - ArtCraft is an intentional crafting engine for artists, designers, and filmmakers
-- [fady-saied/Nvidia-Fedora-Guide](https://github.com/fady-saied/Nvidia-Fedora-Guide) - A complete guide on getting Nvidia&#39;s Proprietary drivers for Fedora desktops (Workstation, KDE and Atomic) with instructions for Secure Boot and encrypted drives.
-- [gillesduif/iGloo](https://github.com/gillesduif/iGloo) - A Windows application that automates and simplifies migration to Linux, handling dual-boot installation, user data, browser sessions, GPU drivers and system settings.
 
 ### 📰 Recent Blog Posts <a href="https://joshuacasey.net/posts/index.xml"><img alt="Static Badge" src="https://img.shields.io/badge/rss-FFA500.svg?style=for-the-badge&logo=rss&logoColor=white&labelColor=FFA500&color=FFA500" /></a>
 
